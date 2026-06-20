@@ -62,27 +62,27 @@
   "emojis": [
     {
       "name": "Noto Color Emoji 🤔",
-      "url": "https://github.com/rooootdev/larafonts/raw/refs/heads/main/emojis/notocoloremoji.ttf",
+      "url": "https://github.com/neonmodder123/larafonts/raw/refs/heads/main/emojis/notocoloremoji.ttf",
       "format": "truetype"
     },
     {
       "name": "Open Moji Black 🤔",
-      "url": "https://github.com/rooootdev/larafonts/raw/refs/heads/main/emojis/openmojiblack.ttf",
+      "url": "https://github.com/neonmodder123/larafonts/raw/refs/heads/main/emojis/openmojiblack.ttf",
       "format": "truetype"
     },
     {
       "name": "Open Moji Color 🤔",
-      "url": "https://github.com/rooootdev/larafonts/raw/refs/heads/main/emojis/openmojicolor.ttf",
+      "url": "https://github.com/neonmodder123/larafonts/raw/refs/heads/main/emojis/openmojicolor.ttf",
       "format": "truetype"
     },
     {
       "name": "Open Sans 🤔",
-      "url": "https://github.com/rooootdev/larafonts/raw/refs/heads/main/emojis/opensans.ttf",
+      "url": "https://github.com/neonmodder123/larafonts/raw/refs/heads/main/emojis/opensans.ttf",
       "format": "truetype"
     },
     {
-      "name": "Twemoji 🤔",
-      "url": "https://github.com/rooootdev/larafonts/raw/refs/heads/main/emojis/twemoji.ttf",
+      "name": "Twemoji 🤔 testing",
+      "url": "https://github.com/neonmodder123/larafonts/raw/refs/heads/main/emojis/twemoji.ttc",
       "format": "truetype"
     }
   ]
